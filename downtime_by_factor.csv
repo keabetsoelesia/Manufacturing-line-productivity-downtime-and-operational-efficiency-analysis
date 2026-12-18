@@ -1,0 +1,13 @@
+Description,Total_Minutes,Occurrences,Pct of total
+Machine adjustment,332.0,12,23.919308357348704
+Machine failure,254.0,11,18.29971181556196
+Inventory shortage,225.0,9,16.210374639769455
+Batch change,160.0,5,11.527377521613833
+Batch coding error,145.0,6,10.446685878962537
+Other,74.0,6,5.3314121037463975
+Product spill,57.0,3,4.106628242074928
+Calibration error,49.0,3,3.5302593659942363
+Labeling error,42.0,2,3.025936599423631
+Label switch,33.0,3,2.377521613832853
+Conveyor belt jam,17.0,1,1.2247838616714697
+Emergency stop,0.0,0,0.0
